@@ -1,4 +1,4 @@
-# Kaj je nakup prenosnega račuinalnika.
+# Kaj je nakup prenosnega računalnika.
 Nakup prenosnega računalnika je spletna trgovina, kjer izbiramo želen prenosni računalnik in ga naročimo. Uporabnikom omogoča enostaven pogled, kjer si izbran izdelek dodajo v košarico in ga po korakih spletne trgovine naročijo na izbrano lokacijo.
 
 ## Zakaj priporočajo Nakup prenosnega računalnika.
